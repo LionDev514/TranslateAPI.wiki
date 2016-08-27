@@ -1,5 +1,5 @@
 Language List:
-``java
+```java
         ENGLISH("English", "en"),
         RUSSIAN("Russian", "ru"),
         DUTCH("Dutch", "nl"),
@@ -52,21 +52,21 @@ Language List:
         GUJARATI("Gujarati","gu"),
         JAPANESE("Japanese","ja"),
         TURKISH("Turkish","tr");
-``
+```
 shortName():
 return the language short name, for example:
-``java
+```java
 String s=shortName(Lang.SPANISH);
-``
+```
 forLangName():
 return Lang, example:
-``java
+```java
 Lang l = forLangName("Spanish");
-``
+```
 forShortString():
 return Lang, example:
-``java
+```java
 Lang l = forShortString("es");
-``
+```
 
 All methods throws YandexUnsupportedLanguageException 
