@@ -56,17 +56,17 @@ Language List:
 shortName():
 return the language short name, for example:
 ```java
-String s=shortName(Lang.SPANISH);
+String s=Lang.hortName(Lang.SPANISH);
 ```
 forLangName():
 return Lang, example:
 ```java
-Lang l = forLangName("Spanish");
+Lang l = Lang.forLangName("Spanish");
 ```
 forShortString():
 return Lang, example:
 ```java
-Lang l = forShortString("es");
+Lang l = Lang.forShortString("es");
 ```
 
 All methods throws YandexUnsupportedLanguageException 
